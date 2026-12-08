@@ -1,6 +1,6 @@
 # Отчёт. CRM и запуск работы
 
-Репозиторий: [https://github.com/w4htz/project-management-start-template]
+Репозиторий: [https://github.com/rborovskoy2007/Software-project-management]
 
 Проект: https://bitrix24.ru — Проект «СЕВЕР — запуск интернет-магазина» (существующий проект из прошлых практик, в котором ведётся координация запуска).
 

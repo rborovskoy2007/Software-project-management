@@ -2,7 +2,7 @@
 Александр Стружинский, группа 11/2-РПО-25/1
 
 ## Ссылки
-- **Репозиторий:** https://github.com/[твой-логин-github]/project-management
+- **Репозиторий:** https://github.com/rborovskoy2007/Software-project-management
 - **Проект:** https://bitrix24.rubbkLafDEzAaX6iPZq0ht/edit
 Север — запуск интернет-магазина.
 

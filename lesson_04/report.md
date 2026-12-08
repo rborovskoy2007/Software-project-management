@@ -1,6 +1,6 @@
 # Практика 04. От требований к плану работ
 
-Репозиторий: https://github.com/w4htz
+Репозиторий: https://github.com/rborovskoy2007/Software-project-management
 
 Проект: https://bitrix24.ru
 
